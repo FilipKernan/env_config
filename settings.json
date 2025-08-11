@@ -1,0 +1,108 @@
+
+{
+    "workbench.colorTheme": "Default Dark+",
+    "vim.easymotion": true,
+    "vim.incsearch": true,
+    "vim.useSystemClipboard": true,
+    "vim.useCtrlKeys": true,
+    "vim.hlsearch": true,
+    "vim.insertModeKeyBindings": [
+        {
+        "before": ["j", "j"],
+        "after": ["<Esc>"]
+        }
+    ],
+    "vim.normalModeKeyBindingsNonRecursive": [
+        {
+        "before": ["<leader>", "d"],
+        "after": ["d", "d"]
+        },
+        {
+        "before": ["<C-n>"],
+        "commands": [":nohl"]
+        },
+        {
+        "before": ["K"],
+        "commands": ["lineBreakInsert"],
+        "silent": true
+        }
+    ],
+    "vim.leader": "<space>",
+    "vim.handleKeys": {
+        "<C-a>": false,
+        "<C-f>": false
+    },
+
+    "extensions.experimental.affinity": {
+        "vscodevim.vim": 1
+    },
+    "keyboard.dispatch": "keyCode",
+    "vim.vimrc.enable": true,
+    "vim.normalModeKeyBindings": [
+        {
+          "before": ["g", "p", "d"],
+          "commands": ["editor.action.peekDefinition"]
+        },
+        {
+          "before": ["g", "h"],
+          "commands": ["editor.action.showDefinitionPreviewHover"]
+        },
+        {
+          "before": ["g", "i"],
+          "commands": ["editor.action.goToImplementation"]
+        },
+        {
+          "before": ["g", "p", "i"],
+          "commands": ["editor.action.peekImplementation"]
+        },
+        {
+          "before": ["g", "q"],
+          "commands": ["editor.action.quickFix"]
+        },
+        {
+          "before": ["g", "r"],
+          "commands": ["editor.action.referenceSearch.trigger"]
+        },
+        {
+          "before": ["g", "t"],
+          "commands": ["editor.action.goToTypeDefinition"]
+        },
+        {
+          "before": ["g", "p", "t"],
+          "commands": ["editor.action.peekTypeDefinition"]
+        },
+      {
+        "key": "h",
+        "command": "editor.action.scrollLeftHover",
+        "when": "editorHoverFocused"
+      },
+      {
+        "key": "j",
+        "command": "editor.action.scrollDownHover",
+        "when": "editorHoverFocused"
+      },
+      {
+        "key": "k",
+        "command": "editor.action.scrollUpHover",
+        "when": "editorHoverFocused"
+      },
+      {
+        "key": "l",
+        "command": "editor.action.scrollRightHover",
+        "when": "editorHoverFocused"
+      },
+    
+      ],
+      "3dviewer.wireframe": true,
+      "3dviewer.boundingBox": true,
+      "github.copilot.editor.enableAutoCompletions": false,
+      "remote.autoForwardPortsSource": "hybrid",
+      "github.copilot.enable": {
+        "*": true,
+        "plaintext": false,
+        "markdown": true,
+        "scminput": false
+      },
+      "github.copilot.nextEditSuggestions.enabled": true,
+      "files.autoSave": "afterDelay"
+}
